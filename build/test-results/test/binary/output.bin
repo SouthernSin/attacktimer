@@ -1,0 +1,279 @@
+Melee Viggoras Chainmace
+Melee Dagger Slash
+Melee Spear Stab
+Melee Sword Stab
+Melee Scim Slash
+Melee Lance Stab
+Melee Lance Crush
+Melee Lance Slash
+Melee Fang Stab
+Melee Fang Spec
+Melee Generic Slash
+Melee Staff Crush
+Melee Battleaxe Slash
+Melee Mace Stab
+Melee Battleaxe Crush
+Melee 2h Crush
+Melee 2h Slash
+Melee Staff Crush 2
+Melee Staff Crush 3
+Melee Punch
+Melee Kick
+Melee Staff Stab
+Melee Spear Crush
+Melee Staff Slash
+Melee Dlong Spec
+Melee Dragon Mace Spec
+Melee Dragon Dagger Spec
+Melee Dragon Warhammer Spec
+Melee Abyssal Whip
+Melee Granite Maul
+Melee Granite Maul Spec
+Melee Dharoks Greataxe Crush
+Melee Dharoks Greataxe Slash
+Melee Ahrims Staff Crush
+Melee Obby Maul Crush
+Melee Abyssal Dagger Stab
+Melee Abyssal Bludgeon Crush
+Melee Abyssal Bludgeon Spec
+"Melee Leaf Bladed Battleaxe Crush
+Melee Inquisitors Mace
+Melee Barrelchest Anchor Crush
+$Melee Barrelchest Anchor Crush Spec
+"Melee Leaf Bladed Battleaxe Slash
+Melee Godsword Slash
+Melee Godsword Crush
+Melee Godsword Defensive
+Melee Rune Claws Spec
+Melee Dragon Claws Spec
+Melee Vls Spec
+Melee Elder Maul
+Melee Zamorak Godsword Spec
+Melee Elder Maul Spec
+Melee Zamorak Godsword Or Spec
+Melee Saradomin Godsword Spec
+!Melee Saradomin Godsword Or Spec
+Melee Bandos Godsword Spec
+Melee Bandos Godsword Or Spec
+Melee Armadyl Godsword Spec
+Melee Armadyl Godsword Or Spec
+Melee Scythe
+Melee Ghazi Rapier Stab
+Melee Ancient Godsword Spec
+Melee Crystal Halberd Spec
+Melee Soulreaper Axe
+Melee Soulreaper Axe Spec
+Melee Guthans Lunge
+Melee Guthans Swipe
+Melee Guthans Poundma
+Melee Torag Hammers
+Melee Veracs Flail
+Melee Blisterwood Flail Crush
+Melee Bone Dagger Spec
+Melee Dual Macuahuitl
+Melee Blue Moon Spear Spec
+Melee Blue Moon Spear
+Melee Dhins
+Melee Ursine Chainmace Spec
+Melee Ancient Mace Spec
+Melee Dscim Spec
+Melee D2h Spec
+Melee Arclight Spec
+Melee Sara Sword Spec
+Melee Red Keris Spec
+Melee Salamander
+Ranged Chinchompa
+Ranged Shortbow
+Ranged Rune Knife Pvp
+Ranged Magic Shortbow Spec
+Ranged Crossbow Pvp
+Ranged Blowpipe
+Ranged Darts
+Ranged Ballista
+Ranged Ballista Spec
+Ranged Rune Thrownaxe Spec
+Ranged Dragon Thrownaxe Spec
+Ranged Rune Crossbow
+Ranged Rune Crossbow Or
+Ranged Ballista 2
+Ranged Rune Knife
+Ranged Dragon Knife
+Ranged Dragon Knife Spec
+Ranged Dragon Knife Poisoned
+"Ranged Dragon Knife Poisoned Spec
+Ranged Zaryte Crossbow
+Ranged Zaryte Crossbow Pvp
+Ranged Blazing Blowpipe
+Ranged Venator Bow
+Ranged Karil Crossbow
+Ranged Atlatl
+Ranged Atlatl Spec
+Ranged Tonalztics
+Ranged Tonalztics Spec
+Ranged Webweaver Spec
+Ranged Bone Crossbow Spec
+Magic God Spell
+Magic Iban Blast
+Magic Slayer Dart
+Magic Standard Bind
+Magic Standard Bind Staff
+Magic Standard Confuse
+Magic Standard Crumble Undead
+,Magic Standard Crumble Undead Holding Staff
+Magic Standard Enfeeble
+!Magic Standard Strike Bolt Blast
+'Magic Standard Strike Bolt Blast Staff
+Magic Standard Stun
+Magic Standard Surge Staff
+#Magic Standard Vulnerability Curse
+Magic Standard Wave
+Magic Standard Wave Staff
+Magic Standard Weaken
+Magic Ancient Multi Target
+Magic Ancient Single Target
+Magic Arceuus Demonbane
+Magic Arceuus Grasp
+Magic Accursed Sceptre Spec
+Magic Tumekens Shadow
+Magic Warped Sceptre
+$Magic Volatile Nightmare Staff Spec
+Magic Eye Of Ayak Spec
+Magic Imbue
+Spellbook Swap
+Lunar Group
+Lunar Other
+Npc Contact
+
+Vengeance
+Reanimation
+Demonic Offering
+Shadow Veil
+Mark Of Darkness
+Pick Pocketing
+Summon Thrall
+Lunar Teleport
+Monster Examine
+	Humidify
+	Geomancy
+Dream
+Desert Ammy
+Eat Food Or Potion
+Overload Hit
+Taking Hit 1handed Unarmed
+Taking Hit 2h Sword
+Taking Hit Anchor
+Taking Hit Blisterwood Flail
+Taking Hit Blowpipe
+Taking Hit Bulwark
+Taking Hit Chainmace
+Taking Hit Chin Chompa
+Taking Hit Dagger
+Taking Hit Defender
+Taking Hit Fang
+Taking Hit Godsword
+Taking Hit Keris
+Taking Hit Large Staff
+Taking Hit Mace
+Taking Hit Obby Maul
+Taking Hit Scythe
+Taking Hit Shield
+Taking Hit Spear
+Taking Hit Staff
+Taking Hit Unarmed
+Taking Hit Veracs Flail
+Taking Hit Whip
+	Low Alch
+
+High Alch
+Weapon Accursed
+Weapon Blue C Staff A
+Weapon Blue C Staff B
+Weapon Blue C Staff P
+Weapon Bone Staff
+Weapon Dawnbringer
+Weapon Harm
+Weapon Red C Staff A
+Weapon Red C Staff B
+Weapon Red C Staff P
+Weapon Sang
+Weapon Sang Kit
+Weapon Starter Staff
+Weapon Swamp
+Weapon Swamp E
+Weapon Thammaron
+Weapon Trident
+Weapon Trident E
+Weapon Warped Sceptre
+STANDARD_BIND
+STANDARD_CONFUSE
+STANDARD_CRUMBLE_UNDEAD
+STANDARD_CURSE
+STANDARD_EARTH_BLAST
+STANDARD_EARTH_BOLT
+STANDARD_EARTH_STRIKE
+STANDARD_EARTH_SURGE
+STANDARD_EARTH_WAVE
+STANDARD_ENFEEBLE
+STANDARD_ENTANGLE
+STANDARD_FIRE_BLAST
+STANDARD_FIRE_BOLT
+STANDARD_FIRE_STRIKE
+STANDARD_FIRE_SURGE
+STANDARD_IBANS_BLAST_FIRE_WAVE
+STANDARD_SLAYER_DART
+STANDARD_SNARE
+STANDARD_STUN
+STANDARD_VULNERABILITY
+STANDARD_WATER_BLAST
+STANDARD_WATER_BOLT
+STANDARD_WATER_STRIKE
+STANDARD_WATER_SURGE
+STANDARD_WATER_WAVE
+STANDARD_WEAKEN
+STANDARD_WIND_BLAST
+STANDARD_WIND_BOLT
+STANDARD_WIND_STRIKE
+STANDARD_WIND_SURGE
+STANDARD_WIND_WAVE
+ANCIENT_BLOOD_SPELL
+ANCIENT_ICE_SPELL
+ANCIENT_SHADOW_SPELL
+ANCIENT_SMOKE_SPELL
+ARCEUUS_DARK_DEMONBANE
+ARCEUUS_GHOSTLY_GRASP
+ARCEUUS_INFERIOR_DEMONBANE
+ARCEUUS_SKELETAL_GRASP
+ARCEUUS_SUPERIOR_DEMONBANE
+ARCEUUS_UNDEAD_GRASP
+UNARMED
+AXE
+BLUNT
+BOW
+CLAW
+HEAVY_RANGED
+SALAMANDER
+CHINCHOMPA
+GUN
+SLASH_SWORD
+TWO_HANDED_SWORD
+PICKAXE
+POLEARM
+
+POLESTAFF
+SCYTHE
+SPEAR
+SPIKED
+STAB_SWORD
+STAFF
+THROWN
+WHIP
+BLADED_STAFF
+TWO_HANDED_SWORD_GODSWORD
+POWERED_STAFF
+BANNER
+POLEARM_CRYSTAL_HALBERD
+	BLUDGEON
+BULWARK
+POWERED_WAND
+	PARTISAN
+PARTISAN_2
